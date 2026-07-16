@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Imprenta Central Puerto Montt | Timbres, Recetas Médicas, Formularios y Tarjetas</title>
+
+<meta name="description" content="Imprenta Central Puerto Montt. Timbres de goma, recetas médicas, formularios autocopiativos, tarjetas de presentación, diseño gratis y entrega rápida.">
+
+<meta name="keywords" content="imprenta puerto montt,timbres de goma,recetas medicas,formularios autocopiativos,tarjetas de presentacion,imprenta chile">
+
+<meta name="author" content="Imprenta Central">
+
+<meta property="og:title" content="Imprenta Central">
+
+<meta property="og:description" content="Diseño Gratis - Entrega 24 Horas">
+
+<meta property="og:type" content="website">
+
+<meta property="og:image" content="imagen/hero.jpg">
+
+<meta property="og:locale" content="es_CL">
+
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"LocalBusiness",
+"name":"Imprenta Central",
+"image":"imagen/hero.jpg",
+"telephone":"+56978472489",
+"address":{
+"@type":"PostalAddress",
+"addressLocality":"Puerto Montt",
+"addressCountry":"CL"
+},
+"url":"https://imprentacentralpuertomontt.cl"
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:#f6f8fb;
+
+color:#222;
+
+overflow-x:hidden;
+
+}
+
+section{
+
+padding:90px 8%;
+
+}
+
+h1,h2,h3{
+
+font-weight:700;
+
+}
+
+p{
+
+line-height:1.8;
+
+}
+
+a{
+
+text-decoration:none;
+
+}
+
+.hero{
+
+height:100vh;
+
+background:
+
+linear-gradient(rgba(0,40,90,.75),rgba(0,40,90,.75)),
+
+url("imagen/hero.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+color:#fff;
+
+position:relative;
+
+}
+
+.hero h1{
+
+font-size:68px;
+
+font-weight:800;
+
+margin-bottom:20px;
+
+text-shadow:0 5px 20px rgba(0,0,0,.4);
+
+animation:fadeDown 1s;
+
+}
+
+.hero p{
+
+font-size:24px;
+
+max-width:850px;
+
+margin:auto;
+
+animation:fadeUp 1.2s;
+
+}
+
+.hero-buttons{
+
+margin-top:45px;
+
+display:flex;
+
+gap:20px;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:18px 38px;
+
+border-radius:60px;
+
+font-weight:700;
+
+transition:.35s;
+
+display:inline-block;
+
+}
+
+.btn-primary{
+
+background:#ff7a00;
+
+color:white;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 40px rgba(255,122,0,.45);
+
+}
+
+.btn-secondary{
+
+border:2px solid white;
+
+color:white;
+
+}
+
+.btn-secondary:hover{
+
+background:white;
+
+color:#003366;
+
+}
+
+.wave{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:35px;
+
+margin-top:40px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:22px;
+
+overflow:hidden;
+
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+}
+
+.card-content{
+
+padding:30px;
+
+}
+
+.card h3{
+
+font-size:28px;
+
+margin-bottom:15px;
+
+color:#003366;
+
+}
+
+.card p{
+
+margin-bottom:25px;
+
+color:#555;
+
+}
+
+.whatsapp-btn{
+
+display:inline-block;
+
+background:#25D366;
+
+color:white;
+
+padding:14px 28px;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
+
+.whatsapp-btn:hover{
+
+background:#159a48;
+
+}
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:none;
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:none;
+
+}
+
+}
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:none;
+
+}
+
+.counter{
+
+font-size:54px;
+
+font-weight:800;
+
+color:#0055cc;
+
+}
+
+.stats{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:35px;
+
+text-align:center;
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+section{
+
+padding:60px 6%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div>
+
+<h1>IMPRENTA CENTRAL</h1>
+
+<p>
+
+Timbres de Goma • Recetas Médicas • Formularios Autocopiativos • Tarjetas de Presentación
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://wa.me/56978472489" class="btn btn-primary">
+
+Cotizar por WhatsApp
+
+</a>
+
+<a href="#productos" class="btn btn-secondary">
+
+Ver Productos
+
+</a>
+
+</div>
+
+</div>
+
+</section
